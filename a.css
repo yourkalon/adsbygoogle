@@ -1,0 +1,440 @@
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f5f5;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #111;
+        }
+
+        /* =========================
+           MOBILE APP CONTAINER
+        ========================= */
+
+        .app {
+            width: 100%;
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            min-height: 100vh;
+            padding-bottom: 70px;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            height: 58px;
+            background: #fff;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 14px;
+
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Logo */
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo-icon {
+            width: 34px;
+            height: 24px;
+
+            background: #ff0000;
+            border-radius: 7px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #fff;
+        }
+
+        .logo-icon svg {
+            width: 16px;
+            height: 16px;
+            fill: #fff;
+            display: block;
+        }
+
+        .logo-text {
+            color: #111;
+        }
+
+        /* Header right */
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .header-icon {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #333;
+        }
+
+        .header-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+            display: block;
+        }
+
+        /* =========================
+           CATEGORY BAR
+        ========================= */
+
+        .categories {
+            display: flex;
+            gap: 8px;
+
+            overflow-x: auto;
+
+            padding: 12px 12px 12px;
+
+            scrollbar-width: none;
+        }
+
+        .categories::-webkit-scrollbar {
+            display: none;
+        }
+
+        .category {
+            white-space: nowrap;
+
+            background: #f1f1f1;
+
+            padding: 8px 15px;
+
+            border-radius: 18px;
+
+            font-size: 13px;
+
+            cursor: pointer;
+        }
+
+        .category.active {
+            background: #111;
+            color: #fff;
+        }
+
+        /* =========================
+           VIDEO CARD
+        ========================= */
+
+        .video-card {
+            margin-bottom: 18px;
+            background: #fff;
+        }
+
+        /* Thumbnail */
+
+        .thumbnail-wrap {
+            position: relative;
+
+            width: 100%;
+
+            aspect-ratio: 16/9;
+
+            background: #ddd;
+
+            overflow: hidden;
+        }
+
+        .thumbnail {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+        }
+
+        /* Play Button */
+
+        .play-button {
+            position: absolute;
+
+            left: 50%;
+            top: 50%;
+
+            transform: translate(-50%, -50%);
+
+            width: 54px;
+            height: 54px;
+
+            border-radius: 50%;
+
+            background: rgba(0, 0, 0, .75);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #fff;
+        }
+
+        .play-button svg {
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+            display: block;
+            margin-left: 4px;
+        }
+
+        /* Duration */
+
+        .duration {
+            position: absolute;
+
+            right: 8px;
+            bottom: 8px;
+
+            background: rgba(0, 0, 0, .85);
+
+            color: #fff;
+
+            padding: 4px 6px;
+
+            border-radius: 3px;
+
+            font-size: 11px;
+        }
+
+        /* =========================
+           VIDEO INFO
+        ========================= */
+
+        .video-info {
+            display: flex;
+
+            padding: 10px 12px;
+
+            gap: 10px;
+        }
+
+        .channel-avatar {
+            width: 38px;
+            height: 38px;
+
+            border-radius: 50%;
+
+            background: #ff0000;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #fff;
+
+            font-weight: bold;
+
+            flex-shrink: 0;
+        }
+
+        .video-details {
+            flex: 1;
+        }
+
+        .video-title {
+            font-size: 15px;
+
+            font-weight: 600;
+
+            line-height: 20px;
+
+            color: #111;
+
+            display: -webkit-box;
+
+            -webkit-line-clamp: 2;
+
+            -webkit-box-orient: vertical;
+
+            overflow: hidden;
+        }
+
+        .video-meta {
+            margin-top: 5px;
+
+            color: #777;
+
+            font-size: 12px;
+        }
+
+        .more {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .more svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+            display: block;
+        }
+
+        /* =========================
+           LOAD MORE
+        ========================= */
+
+        .load-more {
+            display: block;
+
+            width: calc(100% - 24px);
+
+            margin: 10px 12px 25px;
+
+            padding: 12px;
+
+            border: 0;
+
+            border-radius: 7px;
+
+            background: #111;
+
+            color: #fff;
+
+            font-size: 14px;
+
+            cursor: pointer;
+        }
+
+        /* =========================
+           BOTTOM NAVIGATION
+        ========================= */
+
+        .bottom-nav {
+            position: fixed;
+
+            bottom: 0;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            width: 100%;
+            max-width: 600px;
+
+            height: 62px;
+
+            background: #fff;
+
+            border-top: 1px solid #ddd;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-around;
+
+            z-index: 2000;
+        }
+
+        .nav-item {
+            text-align: center;
+
+            font-size: 11px;
+
+            color: #555;
+
+            cursor: pointer;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .nav-item svg {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+            display: block;
+        }
+
+        .nav-item.active {
+            color: #ff0000;
+        }
+
+        /* =========================
+           DESKTOP
+           MOBILE STYLE ONLY
+        ========================= */
+
+        @media(min-width:601px) {
+
+            body {
+                background: #ddd;
+            }
+
+            .app {
+                box-shadow: 0 0 20px rgba(0, 0, 0, .15);
+            }
+
+        }
+
+        /* =========================
+           HIDE DESKTOP EXTRA
+        ========================= */
+
+        @media(min-width:1000px) {
+
+            .app {
+                max-width: 600px;
+            }
+
+        }
+
+        /* =========================
+           LOADING
+        ========================= */
+
+        .loading {
+            padding: 25px;
+
+            text-align: center;
+
+            color: #777;
+
+            font-size: 13px;
+        }
